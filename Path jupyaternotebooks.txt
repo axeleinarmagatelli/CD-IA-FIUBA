@@ -1,0 +1,10 @@
+Path para directorio previo en JupyaterNotebooks
+
+
+root_path = os.path.abspath(os.path.join(os.getcwd(), '../..'))
+
+# Path to 'custom_loaders'
+loaders_path = os.path.join(root_path)
+
+# Add 'custom_loaders' to the Python path
+sys.path.append(loaders_path)
